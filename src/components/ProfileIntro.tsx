@@ -3,7 +3,7 @@ export function ProfileIntro() {
     <header className="flex flex-row items-center gap-4 w-full">
       <div className="w-[92px] h-[92px] rounded-full flex-shrink-0 overflow-hidden bg-amber-400 flex items-center justify-center">
         <img
-          src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&dpr=1"
+          src="./assets/avatar.png"
           alt="John Chimaobi"
           className="w-full h-full object-cover"
         />

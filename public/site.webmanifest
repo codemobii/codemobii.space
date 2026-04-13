@@ -1,0 +1,21 @@
+{
+  "name": "John Chimaobi — Software Engineer",
+  "short_name": "John Chimaobi",
+  "description": "Software Engineer with 6+ years of experience in web and app development.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/assets/avatar.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/avatar.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
